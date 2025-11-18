@@ -1,0 +1,5 @@
+middlewares -> meio para algo
+
+- funciona pra tratar
+ex: sql injection 
+recebeu a requisicao -> passa pelo middlewares para ver se tem algo errado -> dpps envia pro banco
